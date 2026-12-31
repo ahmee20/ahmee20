@@ -25,6 +25,8 @@ AI Engineer specializing in agentic systems, LLM integration, and production wor
 <p align="center">
   <a href="mailto:ahmad.shahid.ds@gmail.com"><img src="https://img.shields.io/badge/Gmail-ahmad.shahid.ds%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
   &nbsp;&nbsp;
+  <a href="https://ahmad-mehmood.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ahmad--mehmood-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/muhammad-ahmad-236973359/"><img src="https://img.shields.io/badge/LinkedIn-Muhammad_Ahmad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   &nbsp;&nbsp;
   <a href="https://github.com/ahmee20"><img src="https://img.shields.io/badge/GitHub-ahmee20-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
@@ -86,6 +88,7 @@ AI Engineer specializing in agentic systems, LLM integration, and production wor
 
 | Timeline | Role & Organization | Responsibilities |
 | :--- | :--- | :--- |
+| **Oct 2026 to Present** | **AI Engineer**<br/>`Quantum Vanguard` | Building agentic pipelines for an AI-powered cyber range focused on Advanced Persistent Threats (APT) for red and blue teams. Responsible for the APT pipeline. |
 | **Sep 2025 to Mar 2026** | **AI Automation Engineer**<br/>`Tashi Technologies Corp` | Architected and deployed agentic AI workflows integrating LLMs, voice agents, and multiple third-party APIs to automate end-to-end business processes. Owned engineering standards from requirements gathering to production deployment. |
 | **Jun 2025 to Jul 2025** | **Computer Vision Research Assistant**<br/>`Genesys Research Lab` | Worked on infrastructure monitoring research using LiDAR data and deep learning defect detection, integrating GPS coordinates for geospatial mapping. |
 | **Aug 2025 to Dec 2025** | **Lab Demonstrator (Operating Systems)**<br/>`FAST-NUCES, Islamabad` | Mentored 30+ students across OS lab sessions, demonstrating core OS concepts and guiding hands-on lab exercises. |
@@ -102,18 +105,3 @@ AI Engineer specializing in agentic systems, LLM integration, and production wor
 * **Dean's List Award** | FAST-NUCES (Academic Excellence)
 * **Machine Learning with Scikit-Learn** | LinkedIn Learning
 * **Data Analytics with Python** | Simplilearn / Coursera
-
----
-
-### GITHUB TELEMETRY
-
-<div align="center">
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ahmee20&show_icons=true&theme=terminal&title_color=00FF66&text_color=00E5FF&icon_color=00FF66&bg_color=0d1117&hide_border=true)](https://github.com/ahmee20)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmee20&layout=compact&theme=terminal&title_color=00FF66&text_color=00E5FF&icon_color=00FF66&bg_color=0d1117&hide_border=true)](https://github.com/ahmee20)
-
-<br/><br/>
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ahmee20&theme=terminal&background=0d1117&border=00ff66&stroke=00ff66&ring=00e5ff&fire=00ff66&currStreakLabel=00e5ff)](https://github.com/ahmee20)
-
-</div>
